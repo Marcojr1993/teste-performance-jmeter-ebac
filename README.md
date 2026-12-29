@@ -16,3 +16,13 @@ As palavras da busca ficam no arquivo `dados.csv`, entao ele precisa ficar na me
 
 No Summary Report da pra ver a quantidade de requisicoes, media de tempo, erros e throughput.
 No View Results Tree da pra ver cada requisicao separada.
+
+## Ajustes apos a correcao do professor
+
+- Response Assertion validando o conteudo da pagina de resultados,
+  para um retorno 200 de pagina de bloqueio nao contar como sucesso.
+- Para gerar evidencia da execucao em relatorio HTML:
+
+```
+jmeter -n -t teste-performance.jmx -l resultado.jtl -e -o relatorio
+```
